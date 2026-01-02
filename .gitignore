@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Logs & outputs
+runs/
+*.log
+
+# OS
+.DS_Store
